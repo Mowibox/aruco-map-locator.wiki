@@ -1,1 +1,1 @@
-Welcome to the [aruco-map-locator](https://github.com/Mowibox/aruco-map-locator) project documentation. In this wiki, you will find details of the project's background and implementation.
+Welcome to the [aruco-map-locator](https://github.com/Mowibox/aruco-map-locator) project wiki. Here, you will find some details of the project's background and implementation.
