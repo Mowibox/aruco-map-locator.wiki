@@ -1,0 +1,27 @@
+This page lists all the materials I needed to set up this project:
+
+## For the playmat
+Since I wasn't able to get the official vinyl at the start of the project, I first used a cutting mat to represent a miniature environment of the playmat (30x20cm).
+
+## For capturing the video stream
+* [A Raspberry Pi 4B with 4GB RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+* A 16GB SD card with Ubuntu 22.04 OS
+* [A CAM-OV5647 camera](https://github.com/INNO-MAKER/CAM-OV5647/blob/main/CAM-OV5647%20UserManual%20V2.md)
+
+## For the ArUcos tags:
+I used an [online tag generator](https://chev.me/arucogen/) to generate the various tags I needed:
+* Dictionary: 4x4
+* IDs: From 20 to 23 (for the table); and from 1 to 10 (for the robot tag) 
+* Size : 20 mm (2 cm)
+
+
+## For camera calibration:
+I download a calibration chessboard from an [online generator](https://markhedleyjones.com/projects/calibration-checkerboard-collection) with parameters: A4 - 25mm squares - 10x7 verticies, 11x8 squares.
+
+
+## For the calculation unit:
+* PC: The project should run on any fairly recent PC
+* OS: [Ubuntu 24.04](https://ubuntu.com/download/desktop)
+* [Python](https://www.python.org/downloads/)
+* [ROS2 Jazzy Jalisco](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html)
+* [Unity](https://unity.com/download) (Only for the simulation part)
