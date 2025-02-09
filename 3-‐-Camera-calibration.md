@@ -46,7 +46,7 @@ Running the code opens a web page with the camera video stream at: http://XXX.XX
   <br>
 </p>
 
-When the chessboard grid is detected in the image, you can see the different lines of the detection and the counter goes up.`TIME_DELAY` allows you to set the delay between two captures (default is 3s).  Once the total number of images has been reached, the program calculates the calibration parameters and saves them in a yaml file inside the ros2_ws folder (ros2_ws/src/image_provider/config/cam_params.yaml).
+When the chessboard grid is detected in the image, you can see the different lines of the detection and the counter goes up. `TIME_DELAY` allows you to set the delay between two captures (default is 3s).  Once the total number of images has been reached, the program calculates the calibration parameters and saves them in a yaml file inside the ros2_ws folder (ros2_ws/src/image_provider/config/cam_params.yaml).
 
 `cam_params.yaml`:
 ```yaml
