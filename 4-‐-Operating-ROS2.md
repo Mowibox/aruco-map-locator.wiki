@@ -1,0 +1,81 @@
+## Before building the project
+
+Certain parameters must be checked in various files to ensure that ROS nodes are operational:
+
+***
+
+### In the **image_provider** package
+
+Check the first lines of the [image_publisher.cpp file](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/image_provider/src/image_publisher.cpp):
+
+```cpp
+// Frame dimensions
+const int FRAME_WIDTH = 320;
+const int FRAME_HEIGHT = 240;
+```
+You must be sure that the frame dimensions match the size specified during calibration (as explained [here](https://github.com/Mowibox/aruco-map-locator/wiki/3-%E2%80%90-Camera-calibration#adjusting-parameters)).
+
+***
+
+### In the **aruco_map_locator** package
+
+Check the first lines of the [params.py file](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/aruco_map_locator/aruco_map_locator/params.py):
+
+```python
+ROBOT_RADIUS = 0.01     # The robot radius (in m)
+ROBOT_HEIGHT = 0.035    # The robot height (in m)
+
+MARKER_SIZE = 0.02      # In meters (2 cm)
+M_TO_CM = 100           # Meters to centimeters conversion
+WORLD_SIZE = [30, 20]   # World dimensions (w, h) 
+PX_RES = 20             # 1 cm is 1*PX_RES pixels
+
+# Aruco real-world coordinates ID:[x, y] (in cm)
+MARKER_POSITIONS = {
+    20: [6, 14],
+    21: [24, 14],
+    22: [6, 6],
+    23: [24, 6],
+}
+```
+Adjust the above parameters to suit your needs.
+
+***
+
+## Building the project
+
+Once the parameters have been set,you'll need to source the project: 
+```bash
+source /opt/ros/jazzy/setup.bash
+```
+
+Then, go to the root of the `ros2_ws folder` and build the project with `colcon`:
+
+```bash
+colcon build
+```
+
+### Running the nodes
+
+Start by sourcing the project:
+
+```bash
+source install/setup.bash
+```
+
+The `image_publisher` node lets you start the camera feed:
+
+```bash
+ros2 run image_provider image_publisher
+```
+
+You can observe the camera feed with the `image_subscriber` node:
+```bash
+ros2 run image_provider image_subscriber
+```
+
+Start the ArUcos processing can be done with the following command:
+```bash
+ros2 run aruco_map_locator aruco_processing
+```
+
