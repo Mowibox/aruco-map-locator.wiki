@@ -1,6 +1,6 @@
 ## Connecting ROS2 with Unity 
 
-To make the connection between ROS2 and Unity, I used the  [`ros_tcp_endpoint`](https://github.com/Unity-Technologies/ROS-TCP-Endpoint) package. 
+To make the connection between ROS2 and Unity, I used the  [`ros_tcp_endpoint`](https://github.com/Unity-Technologies/ROS-TCP-Endpoint) package provided by the Unity Robotics Hub. 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/83f8e92a-182c-4f64-95be-b5dd1d6bf5e1" alt="ros_unity_communication">
