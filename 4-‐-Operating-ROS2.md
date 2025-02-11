@@ -91,5 +91,21 @@ _Note: If you are running different `image_subsriber` nodes, they must have diff
 
 #### robot_pose_in_frame
 
+For any ArUco tag detected in the scene that is not one of the 4 reference tags, this topic displays the pose ($x, y, \theta_z$) of these tags on an image. The color of the robots depends on the tag ID detected (1 to 5 = Blue; 6 to 10 = Yellow):
+
+```bash
+ros2 run image_provider image_subscriber --ros-args -r __node:=image_subscriber_2 -p topic:=robot_pose_in_frame
+```
 
 #### robot_pose
+
+This topic retrieves tag information in the form of a custom ROS message:
+
+`Pose2D.msg`
+```
+int32 marker_id
+float32 x
+float32 y
+float32 theta
+```
+This information is used to simulate robots in a Unity environment.
