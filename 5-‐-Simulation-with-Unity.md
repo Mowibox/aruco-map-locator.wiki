@@ -1,1 +1,64 @@
 ## Connecting ROS2 with Unity 
+
+To make the connection between ROS2 and Unity, I used the  [`ros_tcp_endpoint`](https://github.com/Unity-Technologies/ROS-TCP-Endpoint) package. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/83f8e92a-182c-4f64-95be-b5dd1d6bf5e1" alt="ros_unity_communication">
+  <br>
+</p>
+
+> A TCP endpoint running as a ROS node, which facilitates message passing to and from Unity and ROS.
+> 
+> The messages being passed between Unity and ROS are expected to be serialized as ROS would internally serialize them. To achieve this, the MessageGeneration plugin (from the [ROS TCP Connector](https://github.com/Unity-Technologies/ROS-TCP-Connector) repo) can generate C# classes, including serialization and deserialization functions, from ROS .msg files.
+> 
+> The ROSConnection plugin (also from [ROS TCP Connector](https://github.com/Unity-Technologies/ROS-TCP-Connector)) provides the Unity scripts necessary to publish, subscribe, or call a service.
+> 
+> — Source: [Unity-Robotics-Hub](https://github.com/Unity-Technologies/Unity-Robotics-Hub)
+
+## Unity setup 
+
+Open the [RobotSimulation](https://github.com/Mowibox/aruco-map-locator/tree/main/unity_ws/RobotSimulation) project inside the `unity_ws` in Unity.
+
+After building and sourcing your colcon workspace, you need at least the following nodes to be active:
+
+`image_publisher`:
+```bash
+ros2 run image_provider image_publisher
+```
+
+`aruco_processing`:
+```bash
+ros2 run aruco_map_locator aruco_processing
+```
+
+`default_server_endpoint`, replacing `<your IP address>` with your ROS machine's IP or hostname:
+```bash
+ros2 run ros_tcp_endpoint default_server_endpoint --ros-args -p ROS_IP:=<your IP address>
+```
+Then run the Unity simulation, if everything goes smoothly, you should be able to manipulate your ArUcos tags to control the simulation:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4d031b03-0ae8-4bd2-b61f-fbeac8e6514f" alt="unity_simulation">
+  <br>
+</p>
+
+## Troubleshooting
+
+_Note: If some components are missing, please refer first to the [official setup tutorial](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros2-environment) (could be useful to take a look if you want to run the project with docker).
+
+## Launch file
+
+I've created a launch file that lets you launch all the nodes in the project at once, instead of having to open different terminals. 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fc9a008d-6322-4ecf-8de6-4f6863a3ef4b" alt="node_graph">
+  <br>
+</p>
+
+The following command:
+```bash
+ros2 launch ros2 launch aruco_map_locator aruco_map_locator_launch.py
+```
+will launch every node you see on the graph, except for the image_publisher, which doesn't have to be launched on the same machine. All you have to do then is launch your node, for example on your Raspberry:
+```bash
+ros2 run image_provider image_publisher
+```
