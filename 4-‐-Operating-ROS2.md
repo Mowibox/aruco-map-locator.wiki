@@ -116,3 +116,8 @@ float32 y
 float32 theta
 ```
 This information is used to simulate robots in a [Unity environment](https://github.com/Mowibox/aruco-map-locator/wiki/5-%E2%80%90-Simulation-with-Unity).
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fc9a008d-6322-4ecf-8de6-4f6863a3ef4b" alt="node_graph">
+  <br>
+</p>
