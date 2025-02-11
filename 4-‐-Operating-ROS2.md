@@ -79,6 +79,9 @@ Start the ArUcos processing can be done with the following command:
 ros2 run aruco_map_locator aruco_processing
 ```
 This node will publish on three different topics:
+
+*** 
+
 #### aruco_frame
 This topic allows you to view the marker poses on the ArUcos tags detected in the camera stream. 
 You can use `image_susbcriber` with the topic name as parameter:
@@ -89,6 +92,8 @@ ros2 run image_provider image_subscriber --ros-args -r __node:=image_subscriber_
 
 _Note: If you are running different `image_subsriber` nodes, they must have different names to avoid conflicts (done with the flag `-r __node:=NODE_NAME`)_
 
+*** 
+
 #### robot_pose_in_frame
 
 For any ArUco tag detected in the scene that is not one of the 4 reference tags, this topic displays the pose ($x, y, \theta_z$) of these tags on an image. The color of the robots depends on the tag ID detected (1 to 5 = Blue; 6 to 10 = Yellow):
@@ -96,6 +101,8 @@ For any ArUco tag detected in the scene that is not one of the 4 reference tags,
 ```bash
 ros2 run image_provider image_subscriber --ros-args -r __node:=image_subscriber_2 -p topic:=robot_pose_in_frame
 ```
+
+***
 
 #### robot_pose
 
@@ -108,4 +115,4 @@ float32 x
 float32 y
 float32 theta
 ```
-This information is used to simulate robots in a Unity environment.
+This information is used to simulate robots in a [Unity environment](https://github.com/Mowibox/aruco-map-locator/wiki/5-%E2%80%90-Simulation-with-Unity).
