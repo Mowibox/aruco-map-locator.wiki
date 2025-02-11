@@ -44,7 +44,7 @@ Then run the Unity simulation, if everything goes smoothly, you should be able t
 
 ## Troubleshooting
 
-_Note: If some components are missing, please refer first to the [official setup tutorial](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros2-environment) (could be useful to take a look if you want to run the project with docker).
+If some components are missing/not working, please refer first to the well written [official setup tutorial](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros2-environment) (could be useful to take a look if you want to run the project with docker).
 
 ## Launch file
 
@@ -62,3 +62,5 @@ will launch every node you see on the graph, except for the image_publisher, whi
 ```bash
 ros2 run image_provider image_publisher
 ```
+
+_Note: For the endpoint server, the launch file automatically retrieves your ROS machine's IP or hostname, so for the time being, note that it may not yet be suitable for use with docker._
