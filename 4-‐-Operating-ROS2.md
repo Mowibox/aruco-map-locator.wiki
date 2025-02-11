@@ -22,7 +22,7 @@ You must be sure that the frame dimensions match the size specified during calib
 Check the first lines of the [params.py file](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/aruco_map_locator/aruco_map_locator/params.py):
 
 ```python
-ROBOT_RADIUS = 0.01     # The robot radius (in m)
+ROBOT_RADIUS = 0.0175   # The robot radius (in m)
 ROBOT_HEIGHT = 0.035    # The robot height (in m)
 
 MARKER_SIZE = 0.02      # In meters (2 cm)
@@ -78,4 +78,18 @@ Start the ArUcos processing can be done with the following command:
 ```bash
 ros2 run aruco_map_locator aruco_processing
 ```
+This node will publish on three different topics:
+#### aruco_frame
+This topic allows you to view the marker poses on the ArUcos tags detected in the camera stream. 
+You can use `image_susbcriber` with the topic name as parameter:
 
+```bash
+ros2 run image_provider image_subscriber --ros-args -r __node:=image_subscriber_1 -p topic:=aruco_frame
+```
+
+_Note: If you are running different `image_subsriber` nodes, they must have different names to avoid conflicts (done with the flag `-r __node:=NODE_NAME`)_
+
+#### robot_pose_in_frame
+
+
+#### robot_pose
