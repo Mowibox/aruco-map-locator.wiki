@@ -58,7 +58,7 @@ The following command:
 ```bash
 ros2 launch ros2 launch aruco_map_locator aruco_map_locator_launch.py
 ```
-will launch every node you see on the graph, except for the image_publisher, which doesn't have to be launched on the same machine. All you have to do then is launch your node, for example on your Raspberry:
+will launch every node you see on the graph, except for the `image_publisher`, which doesn't have to be launched on the same machine. All you have to do then is launch your node, for example on your Raspberry:
 ```bash
 ros2 run image_provider image_publisher
 ```
