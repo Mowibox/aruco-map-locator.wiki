@@ -55,6 +55,12 @@ Then, go to the root of the `ros2_ws folder` and build the project with `colcon`
 colcon build
 ```
 
+_If you've only installed the ROS 2 base packages (`ros-jazzy-ros-base`), you'll need to install the opencv library in addition with this command:_
+
+```bash
+sudo apt install libopencv-dev
+```
+
 ### Running the nodes
 
 Start by sourcing the project:
