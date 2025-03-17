@@ -19,7 +19,21 @@ To make the connection between ROS2 and Unity, I used the  [`ros_tcp_endpoint`](
 
 Open the [RobotSimulation](https://github.com/Mowibox/aruco-map-locator/tree/main/unity_ws/RobotSimulation) project inside the `unity_ws` in Unity.
 
-After building and sourcing your colcon workspace, you need at least the following nodes to be active:
+First of all, you need to import the `ros_tcp_endpoint` submodule by using the following command inside the repository:
+
+```bash
+git submodule update --init --recursive 
+```
+
+After rebuilding and resourcing your colcon workspace: 
+
+```bash
+source install/setup.bash
+colcon build 
+source install/setup.bash
+```
+
+you'll need at least the following nodes to be active:
 
 `image_publisher`:
 ```bash
