@@ -1,4 +1,4 @@
-The [French Robotics Cup](https://www.coupederobotique.fr/) is a national competition organized by the Planète Sciences association, where teams of students and robotics enthusiasts design robots and pit them against each other in 100-second matches, where the aim is to perform a variety of actions on a defined game board.
+The [French Robotics Cup](https://www.coupederobotique.fr/) is a national competition organized by the Planète Sciences association, where teams of students and robotics enthusiasts design robots and put them against each other in 100-second matches, where the aim is to perform a variety of actions on a defined game board.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0a4decc0-0435-4747-9afb-1c5d388eae46" alt="French Robotics Cup 2024" width="500">
