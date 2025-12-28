@@ -70,7 +70,7 @@ I've created a launch file that lets you launch all the nodes in the project at 
 
 The following command:
 ```bash
-ros2 launch ros2 launch aruco_map_locator aruco_map_locator_launch.py
+ros2 launch aruco_map_locator aruco_map_locator_launch.py
 ```
 will launch every node you see on the graph, except for the `image_publisher`, which doesn't have to be launched on the same machine. All you have to do then is launch your node, for example on your Raspberry:
 ```bash
