@@ -24,7 +24,7 @@ I download a calibration chessboard from an [online generator](https://markhedle
 * OS: [Ubuntu 24.04](https://ubuntu.com/download/desktop)
 * [Python](https://www.python.org/downloads/)
 * [ROS2 Jazzy Jalisco](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html)
-* [Unity](https://unity.com/download) (Only for the simulation part)
+* [Unity](https://unity.com/download) (Only for the [simulation](https://github.com/Mowibox/aruco-map-locator/wiki/5-%E2%80%90-Simulation-with-Unity) part)
 
 ## Packages requirements
 
