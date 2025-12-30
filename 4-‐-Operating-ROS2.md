@@ -4,6 +4,21 @@ Certain parameters must be checked in various files to ensure that ROS nodes are
 
 ***
 
+### `ROS_DOMAIN_ID` variable environment
+
+Before you can communicate your Raspberry with your computing unit using ROS2, make sure that the value of the environment variable `ROS_DOMAIN_ID` is identical on both machines by displaying it as follows:
+
+```bash
+echo $ROS_DOMAIN_ID
+```
+
+If `ROS_DOMAIN_ID` is different on your machines or missing, you can assign it a value with the command 
+
+```bash
+export ROS_DOMAIN_ID=42 # replacing 42 with the value of your choice
+```
+_The value must be identical on both machines._
+
 ### In the **image_provider** package
 
 Check the first lines of the [image_publisher.cpp file](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/image_provider/src/image_publisher.cpp):
