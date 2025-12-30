@@ -25,3 +25,17 @@ I download a calibration chessboard from an [online generator](https://markhedle
 * [Python](https://www.python.org/downloads/)
 * [ROS2 Jazzy Jalisco](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html)
 * [Unity](https://unity.com/download) (Only for the simulation part)
+
+## Packages requirements
+
+Install the necessary packages using the `requirements.txt` file tailored to your use case:
+
+* If you are using a Raspberry Pi without GUI (screen), use the `requirements-headless.txt` file 
+```bash
+pip install -r requirements-headless.txt
+```
+
+* On your computer (your GUI calculation unit), use the `requirements-gui.txt` file 
+```bash
+pip install -r requirements-gui.txt
+```
