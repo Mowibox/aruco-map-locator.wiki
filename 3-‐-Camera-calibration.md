@@ -4,13 +4,17 @@ In this type of perspective problem, it is important to calibrate the camera to 
 
 ## Packages requirements
 
-I install these python libraries on my Raspberry Pi by using pip:
+Install the necessary packages using the `requirements.txt` file tailored to your use case:
 
+* If you are using a Raspberry Pi without GUI (screen), use the `requirements-headless.txt` file 
 ```bash
-pip install opencv-python-headless opencv-contrib-python flask 
+pip install -r requirements-headless.txt
 ```
 
-_Note: If you are using your Raspberry Pi with a screen, replace `opencv-python-headless` by `opencv-python`._
+* On your computer, use the `requirements-gui.txt` file 
+```bash
+pip install -r requirements-gui.txt
+```
 
 ## Adjusting parameters
 
