@@ -2,20 +2,6 @@ In this type of perspective problem, it is important to calibrate the camera to 
 
 **Please note: When adjusting your camera's focus, do not touch it again after calibration.**
 
-## Packages requirements
-
-Install the necessary packages using the `requirements.txt` file tailored to your use case:
-
-* If you are using a Raspberry Pi without GUI (screen), use the `requirements-headless.txt` file 
-```bash
-pip install -r requirements-headless.txt
-```
-
-* On your computer, use the `requirements-gui.txt` file 
-```bash
-pip install -r requirements-gui.txt
-```
-
 ## Adjusting parameters
 
 The [camera_calibration.py](https://github.com/Mowibox/aruco-map-locator/blob/main/camera_calibration.py) file can be found at the root of the repository.
