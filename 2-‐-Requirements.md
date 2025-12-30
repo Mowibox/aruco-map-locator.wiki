@@ -22,7 +22,7 @@ I download a calibration chessboard from an [online generator](https://markhedle
 ## For the calculation unit:
 * PC: The project should run on any fairly recent PC
 * OS: [Ubuntu 24.04](https://ubuntu.com/download/desktop)
-* Programming language: [Python](https://www.python.org/downloads/)
+* Programming language: [Python](https://www.python.org/downloads/) 3.12.3
 * Middleware: [ROS2 Jazzy Jalisco](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html)
 * Simulation software: [Unity](https://unity.com/download) (Only for the [simulation](https://github.com/Mowibox/aruco-map-locator/wiki/5-%E2%80%90-Simulation-with-Unity) part)
 
