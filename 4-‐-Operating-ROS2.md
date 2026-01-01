@@ -12,16 +12,15 @@ Before you can communicate your Raspberry with your computing unit using ROS2, m
 echo $ROS_DOMAIN_ID
 ```
 
-If `ROS_DOMAIN_ID` is different on your machines or missing, you can assign it a value with the command 
+If `ROS_DOMAIN_ID` is different on your machines or missing, you can assign it a value with the command:
 
 ```bash
 export ROS_DOMAIN_ID=42 # replacing 42 with the value of your choice
 ```
-_The value must be identical on both machines._
+The value must be identical on both machines.
 
-To avoid having to set `ROS_DOMAIN_ID` every time you open a new terminal, you should add it permanently to your shell configuration file on the Raspberry Pi.
-
-To do this, edit the `.bashrc` file:
+> [!TIP]
+> To avoid having to set `ROS_DOMAIN_ID` every time you open a new terminal, you should add it permanently to your shell configuration file on the Raspberry Pi. To do this, edit the `.bashrc` file:
 
 ```bash
 nano ~/.bashrc
@@ -38,7 +37,7 @@ Save and reload the configuration:
 source ~/.bashrc
 ```
 
-From now on, ROS_DOMAIN_ID will be set automatically for every new terminal session.
+From now on, `ROS_DOMAIN_ID` will be set automatically for every new terminal session.
 
 ***
 
@@ -60,13 +59,13 @@ You must be sure that the frame dimensions match the size specified during calib
 Check the first lines of the [params.py file](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/aruco_map_locator/aruco_map_locator/params.py):
 
 ```python
-ROBOT_RADIUS = 0.0175   # The robot radius (in m)
-ROBOT_HEIGHT = 0.035    # The robot height (in m)
+ROBOT_RADIUS = 0.01  # The robot radius for vizualization (in m)
+ROBOT_HEIGHT = 0.035  # The robot height (in m)
 
-MARKER_SIZE = 0.02      # In meters (2 cm)
-M_TO_CM = 100           # Meters to centimeters conversion
-WORLD_SIZE = [30, 20]   # World dimensions (w, h) 
-PX_RES = 20             # 1 cm is 1*PX_RES pixels
+MARKER_SIZE = 0.02  # In meters (2 cm)
+M_TO_CM = 100  # Meters to centimeters conversion
+WORLD_SIZE = [30, 20]  # World dimensions (w, h)
+PX_RES = 20  # 1 cm is worth 1*PX_RES pixels
 
 # Aruco real-world coordinates ID:[x, y] (in cm)
 MARKER_POSITIONS = {
@@ -92,8 +91,8 @@ Then, go to the root of the `ros2_ws folder` and build the project with `colcon`
 ```bash
 colcon build
 ```
-
-_If you've only installed the ROS 2 base packages (`ros-jazzy-ros-base`), you'll need to install the opencv library in addition with this command:_
+> [!WARNING]
+> _If you've only installed the ROS 2 base packages (`ros-jazzy-ros-base`), you'll need to install the opencv library in addition with this command:_
 
 ```bash
 sudo apt install libopencv-dev
