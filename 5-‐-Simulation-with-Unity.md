@@ -77,4 +77,5 @@ will launch every node you see on the graph, except for the `image_publisher`, w
 ros2 run image_provider image_publisher
 ```
 
-_Note: For the endpoint server, the launch file automatically retrieves your ROS machine's IP or hostname, so for the time being, note that it may not yet be suitable for use with docker._
+> [!NOTE] 
+> For the endpoint server, the launch file automatically retrieves your ROS machine's IP or hostname, so for the time being, note that it may not yet be suitable for use with docker._
