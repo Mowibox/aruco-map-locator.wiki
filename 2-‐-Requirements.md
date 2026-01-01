@@ -1,4 +1,5 @@
-This page lists all the materials I needed to set up this project:
+> [!NOTE]
+> This page lists all the materials I needed to set up this project:
 
 ## For the playmat
 Since I wasn't able to get the official vinyl at the start of the project, I first used a cutting mat to represent a miniature environment of the playmat (30x20cm).
