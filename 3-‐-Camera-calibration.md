@@ -1,6 +1,6 @@
 In this type of perspective problem, it is important to calibrate the camera to avoid distortions that would distort the values observed with the camera.
 
-> [!WARNING]
+> [!CAUTION]
 > **Please note: When adjusting your camera's focus, do not touch it again after calibration.**
 
 ## Adjusting parameters
