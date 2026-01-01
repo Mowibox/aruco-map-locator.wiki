@@ -10,7 +10,7 @@ Modify the first lines of the codes with your own parameters:
 
 ```python
 CHESSBOARD_SIZE = (7, 10) # Number of inners corners (row, col)
-SQUARE_SIZE = 0.025       # In meters (25 mm)
+SQUARE_SIZE = 0.025       # Size of a chessboard square (in meters)
 N_IMAGES = 0              # Counter for the number of chessboard detections (NOTHING TO CHANGE HERE!)
 TIME_DELAY = 3            # Minimal time between two detections (You can change it if you need to)
 
