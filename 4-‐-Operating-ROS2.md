@@ -19,6 +19,29 @@ export ROS_DOMAIN_ID=42 # replacing 42 with the value of your choice
 ```
 _The value must be identical on both machines._
 
+To avoid having to set `ROS_DOMAIN_ID` every time you open a new terminal, you should add it permanently to your shell configuration file on the Raspberry Pi.
+
+To do this, edit the `.bashrc` file:
+
+```bash
+nano ~/.bashrc
+```
+Add the following line at the end of the file:
+
+```bash
+export ROS_DOMAIN_ID=42 # as an example
+```
+
+Save and reload the configuration:
+
+```bash
+source ~/.bashrc
+```
+
+From now on, ROS_DOMAIN_ID will be set automatically for every new terminal session.
+
+***
+
 ### In the **image_provider** package
 
 Check the first lines of the [image_publisher.cpp file](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/image_provider/src/image_publisher.cpp):
