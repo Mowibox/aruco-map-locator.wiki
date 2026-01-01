@@ -1,10 +1,11 @@
 In this type of perspective problem, it is important to calibrate the camera to avoid distortions that would distort the values observed with the camera.
 
-**Please note: When adjusting your camera's focus, do not touch it again after calibration.**
+> [!WARNING]
+> **Please note: When adjusting your camera's focus, do not touch it again after calibration.**
 
 ## Adjusting parameters
 
-The [camera_calibration.py](https://github.com/Mowibox/aruco-map-locator/blob/main/camera_calibration.py) file can be found at the root of the repository.
+The [`camera_calibration.py`](https://github.com/Mowibox/aruco-map-locator/blob/main/camera_calibration.py) file can be found at the root of the repository.
 
 Modify the first lines of the codes with your own parameters:
 
@@ -19,7 +20,8 @@ FRAME_WIDTH = 320
 FRAME_HEIGHT = 240
 ```
 
-_Note: Note that the frame size you use for calibration must later be consistent with your video stream display size. I used a small frame size (320x240) to improve performance and reduce latency. If you're using more powerful hardware than a Raspberry 4, feel free to increase the size!_
+> [!NOTE] 
+> Note that the frame size you use for calibration must later be consistent with your video stream display size. I used a small frame size (320x240) to improve performance and reduce latency. If you're using more powerful hardware than a Raspberry 4, feel free to increase the size!_
 
 ## How to use the code
 
@@ -28,7 +30,7 @@ Run the code with the following line:
 python3 camera_calibration.py 
 ```
 
-Running the code opens a web page with the camera video stream at: http://XXX.XXX.XXX.XXX:5000 with XXX.XXX.XXX.XXX the IP address of my Raspberry Pi. As I'm using it headless, I open this page with my laptop.
+Running the code opens a web page with the camera video stream at: `http://XXX.XXX.XXX.XXX:5000` with `XXX.XXX.XXX.XXX` the IP address of my Raspberry Pi. As I'm using it headless, I open this page with my laptop.
 
 
 <p align="center">
@@ -38,7 +40,7 @@ Running the code opens a web page with the camera video stream at: http://XXX.XX
 
 When the chessboard grid is detected in the image, you can see the different lines of the detection and the counter goes up. `TIME_DELAY` allows you to set the delay between two captures (default is 3s).  Once the total number of images has been reached, the program calculates the calibration parameters and saves them in a yaml file inside the ros2_ws folder (ros2_ws/src/image_provider/config/cam_params.yaml).
 
-`cam_params.yaml`:
+[`cam_params.yaml`](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/image_provider/config/cam_params.yaml):
 ```yaml
 camera_matrix:
 - - 286.92089496386194
