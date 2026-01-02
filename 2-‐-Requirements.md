@@ -31,17 +31,20 @@ I download a calibration chessboard from an [online generator](https://markhedle
 
 Install the necessary packages using the `requirements.txt` file tailored to your use case:
 
-* If you are using a Raspberry Pi without GUI (screen), use the `requirements-headless.txt` file 
+* If you are using a Raspberry Pi without GUI (screen), use:
+
 ```bash
 pip install .[headless]
 ```
 
-* On your computer (your GUI calculation unit), use the `requirements-gui.txt` file 
+* On your computer (your GUI calculation unit), use:
+
 ```bash
 pip install .[gui]
 ```
 
-* For development tools
+* For development tools, use:
+
 ```bash
 pip install .[dev]
 ```
