@@ -38,7 +38,7 @@ pip install .[headless]
 
 * On your computer (your GUI calculation unit), use the `requirements-gui.txt` file 
 ```bash
-pip install .[dev]
+pip install .[gui]
 ```
 
 * For development tools
