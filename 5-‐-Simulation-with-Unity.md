@@ -49,12 +49,32 @@ ros2 run aruco_map_locator aruco_processing
 ```bash
 ros2 run ros_tcp_endpoint default_server_endpoint --ros-args -p ROS_IP:=<your IP address>
 ```
+You'll also need to replace `0.0.0.0` by your IP Adress in Robotics > ROS Settings:
+
+<p align="center">
+    <img width="594" height="367" alt="image" src="https://github.com/user-attachments/assets/45d0947d-02a9-4e29-9c83-b57ef644ace2" alt="ROS Settings in Unity"/>
+</p>
+
 Then run the Unity simulation, if everything goes smoothly, you should be able to manipulate your ArUcos tags to control the simulation:
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4d031b03-0ae8-4bd2-b61f-fbeac8e6514f" alt="unity_simulation">
   <br>
 </p>
+
+> [!TIP]
+> By default, the blue robot is linked to the ArUco 1 tag, while the yellow robot is linked to the ArUco 6 tag.  It is possible to modify the identifier of the detected tag in files [unity_ws/RobotSimulationAssets/Scripts/BlueRobot.cs](https://github.com/Mowibox/aruco-map-locator/blob/main/unity_ws/RobotSimulation/Assets/Scripts/BlueRobot.cs) and , [unity_ws/RobotSimulation/Assets/Scripts/YellowRobot.cs](https://github.com/Mowibox/aruco-map-locator/blob/main/unity_ws/RobotSimulation/Assets/Scripts/YellowRobot.cs) respectively.
+
+Example with[`BlueRobot.cs`](https://github.com/Mowibox/aruco-map-locator/blob/main/unity_ws/RobotSimulation/Assets/Scripts/BlueRobot.cs):
+```cs
+using UnityEngine;
+using Unity.Robotics.ROSTCPConnector;
+using RosPose2D = RosMessageTypes.Pose2d.Pose2DMsg;
+
+public class BlueRobot : MonoBehaviour
+{
+    public int robotID = 1; // <- Change here!
+```
 
 ## Troubleshooting
 
@@ -78,4 +98,4 @@ ros2 run image_provider image_publisher
 ```
 
 > [!NOTE] 
-> For the endpoint server, the launch file automatically retrieves your ROS machine's IP or hostname, so for the time being, note that it may not yet be suitable for use with docker._
+> For the endpoint server, the launch file automatically retrieves your ROS machine's IP or hostname, so for the time being, note that it may not yet be suitable for use with docker.
