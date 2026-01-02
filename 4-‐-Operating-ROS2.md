@@ -87,7 +87,7 @@ source /opt/ros/jazzy/setup.bash
 Then, go to the root of the `ros2_ws folder` and build the project with `colcon`:
 
 ```bash
-colcon build
+colcon build --symlink-install
 ```
 > [!IMPORTANT]
 > _If you've only installed the ROS 2 base packages (`ros-jazzy-ros-base`), you'll need to install the opencv library in addition with this command:_
