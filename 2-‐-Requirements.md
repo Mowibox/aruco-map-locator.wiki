@@ -33,10 +33,15 @@ Install the necessary packages using the `requirements.txt` file tailored to you
 
 * If you are using a Raspberry Pi without GUI (screen), use the `requirements-headless.txt` file 
 ```bash
-pip install -r requirements-headless.txt
+pip install .[headless]
 ```
 
 * On your computer (your GUI calculation unit), use the `requirements-gui.txt` file 
 ```bash
-pip install -r requirements-gui.txt
+pip install .[dev]
+```
+
+* For development tools
+```bash
+pip install .[dev]
 ```
