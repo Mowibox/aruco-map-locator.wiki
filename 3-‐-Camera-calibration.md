@@ -21,7 +21,7 @@ FRAME_HEIGHT = 240
 ```
 
 > [!NOTE] 
-> Note that the frame size you use for calibration must later be consistent with your video stream display size. I used a small frame size (320x240) to improve performance and reduce latency. If you're using more powerful hardware than a Raspberry 4, feel free to increase the size!_
+> Note that the frame size you use for calibration must later be consistent with your video stream display size. I used a small frame size (320x240) to improve performance and reduce latency. If you're using more powerful hardware than a Raspberry 4, feel free to increase the size!
 
 ## How to use the code
 
