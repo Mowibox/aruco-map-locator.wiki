@@ -1,13 +1,7 @@
-> [!NOTE]
-> This page lists all the materials I needed to set up this project:
+This page lists all the materials I needed to set up this project:
 
 ## For the playmat
 Since I wasn't able to get the official vinyl at the start of the project, I first used a cutting mat to represent a miniature environment of the playmat (30x20cm).
-
-## For capturing the video stream
-* [A Raspberry Pi 4B with 4GB RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
-* A 16GB SD card with Ubuntu 22.04 OS
-* [A CAM-OV5647 camera](https://github.com/INNO-MAKER/CAM-OV5647/blob/main/CAM-OV5647%20UserManual%20V2.md)
 
 ## For the ArUcos tags:
 I used an [online tag generator](https://chev.me/arucogen/) to generate the various tags I needed:
@@ -26,6 +20,15 @@ I download a calibration chessboard from an [online generator](https://markhedle
 * Programming language: [Python](https://www.python.org/downloads/) 3.12.3
 * Middleware: [ROS2 Jazzy Jalisco](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html)
 * Simulation software: [Unity](https://unity.com/download) (Only for the [simulation](https://github.com/Mowibox/aruco-map-locator/wiki/5-%E2%80%90-Simulation-with-Unity) part)
+
+## For capturing the video stream
+* [A Raspberry Pi 4B with 4GB RAM](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+* A 16GB SD card with Ubuntu 22.04 OS
+* [A CAM-OV5647 camera](https://github.com/INNO-MAKER/CAM-OV5647/blob/main/CAM-OV5647%20UserManual%20V2.md)
+
+> [!NOTE]
+> The Raspberry Pi can also be replaced by a USB camera directly connected to the computing unit (PC).
+In this configuration, the entire project (video capture, ArUco detection, and pose estimation) can run solely on the computing unit without requiring a Raspberry Pi.
 
 ## Packages requirements
 
