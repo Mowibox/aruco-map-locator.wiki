@@ -7,7 +7,7 @@ Since I wasn't able to get the official vinyl at the start of the project, I fir
 I used an [online tag generator](https://chev.me/arucogen/) to generate the various tags I needed:
 * Dictionary: 4x4
 * IDs: From 20 to 23 (for the table); and from 1 to 10 (for the robot tag) 
-* Size : 20 mm (2 cm)
+* Size : 20 mm (2 cm). you can change the sizes to fit the dimensions of your scene.
 
 
 ## For camera calibration:
