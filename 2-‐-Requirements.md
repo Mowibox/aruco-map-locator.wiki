@@ -13,6 +13,8 @@ I used an [online tag generator](https://chev.me/arucogen/) to generate the vari
 ## For camera calibration:
 I download a calibration chessboard from an [online generator](https://markhedleyjones.com/projects/calibration-checkerboard-collection) with parameters: A4 - 25mm squares - 10x7 verticies, 11x8 squares.
 
+The chessboard I use for calibration is also available in PDF format in the [docs/](https://github.com/Mowibox/aruco-map-locator/blob/main/docs/calibration_chessboard.pdf) folder.
+
 
 ## For the calculation unit:
 * PC: The project should run on any fairly recent PC
