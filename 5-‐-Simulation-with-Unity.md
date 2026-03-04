@@ -49,11 +49,20 @@ ros2 run aruco_map_locator aruco_processing
 ```bash
 ros2 run ros_tcp_endpoint default_server_endpoint --ros-args -p ROS_IP:=<your IP address>
 ```
-You'll also need to replace `0.0.0.0` by your IP Adress in Robotics > ROS Settings:
+You'll also need to replace `0.0.0.0` by your IP Address in Robotics > ROS Settings:
 
 <p align="center">
-    <img width="594" height="367" alt="image" src="https://github.com/user-attachments/assets/45d0947d-02a9-4e29-9c83-b57ef644ace2" alt="ROS Settings in Unity"/>
+    <img width="594" height="367" alt="ROS Settings in Unity" src="https://github.com/user-attachments/assets/45d0947d-02a9-4e29-9c83-b57ef644ace2"/>
 </p>
+
+By default, the blue robot is linked to ArUco marker 1, while the yellow robot is linked to ArUco marker 6. You can change the ID of the detected marker by selecting the cube associated with the robot in the hierarchy on the left, then modifying the Robot ID field in the Inspector on the right (Robot Controller (Script)) :
+
+<p align="center">
+    <img width="614" height="199" alt="image" src="https://github.com/user-attachments/assets/444d31d9-152d-48f1-ac85-5dc978bca95a" />
+</p>
+
+
+If necessary, also update the Real World Map Dimensions fields (World Width, World Height):** the values must match those defined in your [`params.py`](https://github.com/Mowibox/aruco-map-locator/blob/main/ros2_ws/src/aruco_map_locator/aruco_map_locator/params.py#L26) file, in the `WORLD_SIZE` variable.
 
 Then run the Unity simulation, if everything goes smoothly, you should be able to manipulate your ArUcos tags to control the simulation:
 
@@ -62,23 +71,9 @@ Then run the Unity simulation, if everything goes smoothly, you should be able t
   <br>
 </p>
 
-> [!TIP]
-> By default, the blue robot is linked to the ArUco 1 tag, while the yellow robot is linked to the ArUco 6 tag.  It is possible to modify the identifier of the detected tag in files [unity_ws/RobotSimulationAssets/Scripts/BlueRobot.cs](https://github.com/Mowibox/aruco-map-locator/blob/main/unity_ws/RobotSimulation/Assets/Scripts/BlueRobot.cs) and , [unity_ws/RobotSimulation/Assets/Scripts/YellowRobot.cs](https://github.com/Mowibox/aruco-map-locator/blob/main/unity_ws/RobotSimulation/Assets/Scripts/YellowRobot.cs) respectively.
-
-Example with[`BlueRobot.cs`](https://github.com/Mowibox/aruco-map-locator/blob/main/unity_ws/RobotSimulation/Assets/Scripts/BlueRobot.cs):
-```cs
-using UnityEngine;
-using Unity.Robotics.ROSTCPConnector;
-using RosPose2D = RosMessageTypes.Pose2d.Pose2DMsg;
-
-public class BlueRobot : MonoBehaviour
-{
-    public int robotID = 1; // <- Change here!
-```
-
 ## Troubleshooting
 
-If some components are missing/not working, please refer first to the well written [official setup tutorial](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros2-environment) (could be useful to take a look if you want to run the project with docker).
+If some components are missing/not working, please refer first to the well written [official setup tutorial](https://github.com/Unity-Technologies/Unity-Robotics-Hub/blob/main/tutorials/ros_unity_integration/setup.md#-ros2-environment) _(could be useful to take a look if you want to run the project with docker)._
 
 ## Launch file
 
