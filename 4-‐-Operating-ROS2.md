@@ -79,7 +79,7 @@ Adjust the above parameters to suit your needs.
 
 ## Building the project
 
-Once the parameters have been set,you'll need to source the project: 
+Once the parameters have been set, you'll need to source the project: 
 ```bash
 source /opt/ros/jazzy/setup.bash
 ```
