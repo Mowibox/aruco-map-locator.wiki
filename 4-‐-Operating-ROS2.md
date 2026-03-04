@@ -62,7 +62,7 @@ Check the first lines of the [params.py file](https://github.com/Mowibox/aruco-m
 ROBOT_RADIUS = 0.01  # The robot radius for vizualization (m)
 ROBOT_HEIGHT = 0.035  # The robot height (m)
 
-MARKER_SIZE = 0.02  # In meters (2 cm)
+MARKER_SIZE = 0.02  # Marker size (m)
 WORLD_SIZE = [0.30, 0.20]  # World dimensions (w, h), (m)
 
 # Aruco real-world coordinates ID:[x, y] (m)
@@ -72,6 +72,13 @@ MARKER_POSITIONS = {
     22: [0.06, 0.06],
     23: [0.24, 0.06],
 }
+
+WEIGHT_HMTX = 0.75  # Weight for the homography matrix position estimation
+WEIGHT_PNP = 0.25  # Weight for the PnP posiiton estimation
+
+# For visualization purposes (robot_pose_in_map)
+IMAGE_WIDTH = 600  # Image width (px)
+IMAGE_HEIGHT = 400  # Image height (px)
 ```
 Adjust the above parameters to suit your needs.
 
